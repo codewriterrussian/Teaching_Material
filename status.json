@@ -1,5 +1,5 @@
 {
-  "record_date": "2026-12-14",
+  "record_date": "2026-12-21",
   "goal": {
     "exam": "APCS",
     "target_level": "中級",
@@ -18,6 +18,18 @@
       "homework": "",
       "homework_status": "not_recorded",
       "next_class": "接續 APCS 中級能力診斷測驗，從 Q11 開始進行字串與文字處理相關題目，並視學生的作答情況安排進階及綜合應用題。特別觀察學生的題意理解速度、解題思路轉換、邏輯拆解、邊界條件處理及獨立完成題目的能力，針對不足之處進行加強。"
+    },
+    {
+      "date": "2026-12-21",
+      "platform": "本機",
+      "planned_questions": "APCS 轉動迷宮（APCS_202611m3_轉動迷宮_學生版.ipynb）",
+      "completed_questions": "轉動迷宮教材中的 10 題練習",
+      "pending_questions": "先前 APCS 中級能力診斷測驗 Q11–Q50；本堂教材其餘進度未記錄",
+      "student_issue": "學生具備基本程式設計概念，但閱讀題目時，將題意轉換為程式邏輯的過程較不順暢，容易在撰寫程式時卡住。",
+      "teaching_note": "本堂透過逐步拆解轉動迷宮題目的條件與解題流程，引導學生理解題意並建立程式邏輯。學生在引導後較快進入狀況，順利完成教材中的 10 題練習。",
+      "homework": "",
+      "homework_status": "not_recorded",
+      "next_class": "建議持續進行 APCS 中級綜合題型練習，加強題意分析、邏輯拆解及獨立解題能力；鼓勵先以紙筆整理條件與執行順序。"
     }
   ]
 }
