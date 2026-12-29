@@ -1,5 +1,5 @@
 {
-  "record_date": "2026-12-21",
+  "record_date": "2026-12-28",
   "goal": {
     "exam": "APCS",
     "target_level": "中級",
@@ -30,6 +30,18 @@
       "homework": "",
       "homework_status": "not_recorded",
       "next_class": "建議持續進行 APCS 中級綜合題型練習，加強題意分析、邏輯拆解及獨立解題能力；鼓勵先以紙筆整理條件與執行順序。"
+    },
+    {
+      "date": "2026-12-28",
+      "platform": "本機",
+      "planned_questions": "APCS 中級綜合練習三題（連線計分、商品折扣比價、矩形探勘）",
+      "completed_questions": "第一題（連線計分）、第二題（商品折扣比價）",
+      "pending_questions": "第三題（矩形探勘）；先前 APCS 中級能力診斷測驗 Q11–Q50 尚無新增完成紀錄",
+      "student_issue": "學生基本解題方向正確，但程式執行順序及輸入輸出細節仍需注意。",
+      "teaching_note": "本堂完成前兩題，並協助學生修正程式執行順序及輸入輸出細節。建議解題前先整理架構，完成後仔細檢查。",
+      "homework": "自行完成第三題（矩形探勘）",
+      "homework_status": "assigned",
+      "next_class": "檢查第三題作業及程式邏輯，持續加強執行順序與輸入輸出細節。"
     }
   ]
 }
